@@ -1,0 +1,18 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data (regenerated on startup)
+chroma_store/
+output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
